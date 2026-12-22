@@ -1,0 +1,1564 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Penerima Makan Bergizi Gratis (MBG)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#95002A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BE123C',
+        'light-on-primary-container': '#FFD0D2',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#86F2E4',
+        'light-on-secondary-container': '#004D46',
+        'light-tertiary': '#00524B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006C63',
+        'light-on-tertiary-container': '#97EADE',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F9',
+        'light-on-background': '#1C1B1C',
+        'light-surface': '#FDF8F9',
+        'light-surface-dim': '#DDD9DA',
+        'light-surface-bright': '#FDF8F9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F2F3',
+        'light-surface-container': '#F1EDEE',
+        'light-surface-container-high': '#ECE7E8',
+        'light-surface-container-highest': '#E6E1E2',
+        'light-on-surface': '#1C1B1C',
+        'light-surface-variant': '#FFDADB',
+        'light-on-surface-variant': '#5B4041',
+        'light-outline': '#8F6F70',
+        'light-outline-variant': '#E3BDBF',
+        'light-inverse-surface': '#313031',
+        'light-inverse-on-surface': '#F4EFF0',
+        'light-inverse-primary': '#FFB2B7',
+        'dark-primary': '#FFB2B7',
+        'dark-on-primary': '#67001B',
+        'dark-primary-container': '#BE123C',
+        'dark-on-primary-container': '#FFD0D2',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#29A195',
+        'dark-on-secondary-container': '#001D1A',
+        'dark-tertiary': '#82D5CA',
+        'dark-on-tertiary': '#003732',
+        'dark-tertiary-container': '#006C63',
+        'dark-on-tertiary-container': '#97EADE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141314',
+        'dark-on-background': '#E6E1E2',
+        'dark-surface': '#141314',
+        'dark-surface-dim': '#141314',
+        'dark-surface-bright': '#3A393A',
+        'dark-surface-container-lowest': '#0F0E0F',
+        'dark-surface-container-low': '#1C1B1C',
+        'dark-surface-container': '#201F20',
+        'dark-surface-container-high': '#2B292B',
+        'dark-surface-container-highest': '#363435',
+        'dark-on-surface': '#E6E1E2',
+        'dark-surface-variant': '#5B4041',
+        'dark-on-surface-variant': '#E3BDBF',
+        'dark-outline': '#AA888A',
+        'dark-outline-variant': '#5B4041',
+        'dark-inverse-surface': '#E6E1E2',
+        'dark-inverse-on-surface': '#313031',
+        'dark-inverse-primary': '#BB0F3A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'spring-pop': '360ms',
+        'card-enter': '480ms',
+        'bar-fill': '750ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'spring-pop': '0ms',
+        'card-enter': '60ms',
+        'bar-fill': '120ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'spring-pop': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'card-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'bar-fill': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+
+    /* Elastic Spring & Count-Up Animations */
+    @keyframes springCardIn {
+      0% { opacity: 0; transform: translateY(20px) scale(0.97); }
+      70% { opacity: 1; transform: translateY(-3px) scale(1.005); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes modalPopIn {
+      0% { opacity: 0; transform: scale(0.92) translateY(14px); }
+      70% { opacity: 1; transform: scale(1.02) translateY(-2px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    @keyframes toastSlideIn {
+      0% { opacity: 0; transform: translateX(28px) scale(0.95); }
+      70% { opacity: 1; transform: translateX(-4px) scale(1.01); }
+      100% { opacity: 1; transform: translateX(0) scale(1); }
+    }
+    @keyframes rowFadeSlide {
+      0% { opacity: 0; transform: translateY(8px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(4deg); }
+    }
+    @keyframes floatReverse {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(8px) rotate(-4deg); }
+    }
+    @keyframes barGrowX {
+      0% { transform: scaleX(0); }
+      100% { transform: scaleX(1); }
+    }
+    @keyframes sheenSweep {
+      0% { transform: translateX(-120%); }
+      100% { transform: translateX(220%); }
+    }
+    @keyframes livePulseRing {
+      0% { transform: scale(0.9); opacity: 0.9; }
+      70% { transform: scale(1.9); opacity: 0; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+    @keyframes shakeError {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-6px); }
+      40% { transform: translateX(6px); }
+      60% { transform: translateX(-4px); }
+      80% { transform: translateX(4px); }
+    }
+
+    .anim-card-enter {
+      opacity: 0;
+      animation: springCardIn 560ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .anim-delay-1 { animation-delay: 60ms; }
+    .anim-delay-2 { animation-delay: 140ms; }
+    .anim-delay-3 { animation-delay: 220ms; }
+    .anim-delay-4 { animation-delay: 300ms; }
+    .anim-delay-5 { animation-delay: 380ms; }
+
+    .anim-modal-pop {
+      animation: modalPopIn 340ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+    .anim-toast-in {
+      animation: toastSlideIn 320ms cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+    .anim-row-in {
+      opacity: 0;
+      animation: rowFadeSlide 320ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .anim-float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+    .anim-float-reverse {
+      animation: floatReverse 7.5s ease-in-out infinite;
+    }
+    .anim-bar-grow {
+      transform-origin: left center;
+      animation: barGrowX 800ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .anim-shake {
+      animation: shakeError 360ms cubic-bezier(0.36, 0.07, 0.19, 0.97);
+    }
+    .bar-sheen::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 40%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      animation: sheenSweep 2.6s ease-in-out infinite;
+    }
+    .live-pulse-ring::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background-color: currentColor;
+      animation: livePulseRing 1.8s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .anim-card-enter,
+      .anim-modal-pop,
+      .anim-toast-in,
+      .anim-row-in,
+      .anim-float-slow,
+      .anim-float-reverse,
+      .anim-bar-grow,
+      .anim-shake,
+      .bar-sheen::after,
+      .live-pulse-ring::before {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Bar -->
+    <header class="bg-light-primary text-light-on-primary sticky top-0 z-30 shadow-sm border-b border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-3 min-w-0">
+          <button id="btn-sidebar-toggle" onclick="toggleSlideBar()" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="slide-bar" class="w-10 h-10 rounded-md bg-light-primary-container text-light-on-primary inline-flex items-center justify-center shrink-0 hover:bg-light-on-primary/15 active:scale-95 transition-transform transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary">
+            <span id="sidebar-toggle-icon" class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+          <div class="w-10 h-10 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0 shadow-sm transition-transform duration-spring-pop ease-spring-pop hover:scale-110 hover:rotate-6">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">restaurant</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary tracking-wide truncate leading-tight">
+              DASHBOARD PENERIMA MBG
+            </span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container truncate leading-tight">
+              Pos 5 Bakalankrapyak • Program Makan Bergizi Gratis
+            </span>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button id="btn-login-open" onclick="openLoginModal()" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md bg-light-surface-container-lowest text-light-primary shadow-sm hover:bg-light-surface-variant hover:-translate-y-0.5 active:scale-95 transition-transform transition-colors duration-spring-pop ease-spring-pop focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified_user</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Login Admin</span>
+          </button>
+          <button id="btn-logout" onclick="logoutAdmin()" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="hidden inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md bg-light-primary-container text-light-on-primary border border-light-on-primary-container/30 hover:opacity-95 hover:-translate-y-0.5 active:scale-95 transition-transform transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Keluar Admin</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Collapsible Slide Bar Backdrop -->
+    <div id="slide-bar-backdrop" onclick="closeSlideBar()" class="hidden fixed inset-0 z-40 bg-light-on-surface/40 transition-opacity duration-state-change" aria-hidden="true"></div>
+
+    <!-- Collapsible Slide Bar (Drawer) -->
+    <aside id="slide-bar" aria-label="Navigasi Utama" class="fixed top-0 left-0 z-50 h-full w-72 max-w-[85vw] bg-light-surface-container-lowest border-r border-light-outline-variant shadow-2xl -translate-x-full transition-transform duration-spring-pop ease-spring-pop flex flex-col">
+      <div class="h-16 px-gutter-md bg-light-primary text-light-on-primary flex items-center justify-between border-b border-light-primary-container shrink-0">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-8 h-8 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">restaurant</span>
+          </div>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary truncate">Menu MBG Pos 5</span>
+        </div>
+        <button onclick="closeSlideBar()" type="button" aria-label="Sembunyikan slide bar" class="w-8 h-8 rounded-full inline-flex items-center justify-center text-light-on-primary hover:bg-light-on-primary/15 active:scale-90 transition-transform">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_left</span>
+        </button>
+      </div>
+
+      <nav class="flex-1 overflow-y-auto p-gutter-md space-y-gutter-lg">
+        <div class="space-y-1">
+          <p data-design-text-token="label-sm" class="px-3 font-label text-label-sm uppercase text-light-on-surface-variant mb-2">Tampilan</p>
+          <button id="snav-public" onclick="navigateFromSidebar(&#39;public&#39;)" type="button" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-md bg-light-surface-variant text-light-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span>Dashboard Publik</span>
+          </button>
+          <button id="snav-admin" onclick="navigateFromSidebar(&#39;admin&#39;)" type="button" class="w-full flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">admin_panel_settings</span>
+            <span id="snav-admin-label">Panel Admin</span>
+          </button>
+        </div>
+
+        <div class="space-y-1 pt-gutter-sm border-t border-light-outline-variant">
+          <p data-design-text-token="label-sm" class="px-3 font-label text-label-sm uppercase text-light-on-surface-variant mb-2">Kategori Sasaran</p>
+          <button onclick="navigateFromSidebar(&#39;cat-balita&#39;)" type="button" class="w-full flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-body text-body-md transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[18px] text-light-secondary" aria-hidden="true">child_care</span>
+              <span>Balita</span>
+            </span>
+            <span id="snav-cnt-balita" class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm tabular-nums">0</span>
+          </button>
+          <button onclick="navigateFromSidebar(&#39;cat-ibuHamil&#39;)" type="button" class="w-full flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-body text-body-md transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">favorite</span>
+              <span>Ibu Hamil</span>
+            </span>
+            <span id="snav-cnt-bumil" class="px-2 py-0.5 rounded-full bg-light-surface-variant text-light-primary font-mono text-mono-sm tabular-nums">0</span>
+          </button>
+          <button onclick="navigateFromSidebar(&#39;cat-ibuMenyusui&#39;)" type="button" class="w-full flex items-center justify-between px-3 py-2 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-body text-body-md transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[18px] text-warning" aria-hidden="true">sentiment_satisfied</span>
+              <span>Ibu Menyusui</span>
+            </span>
+            <span id="snav-cnt-busui" class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-mono text-mono-sm tabular-nums">0</span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="p-gutter-md border-t border-light-outline-variant bg-light-surface-container-low space-y-2 shrink-0">
+        <button id="snav-btn-login" onclick="closeSlideBar(); openLoginModal();" type="button" class="w-full inline-flex items-center justify-center gap-2 px-gutter-md py-2.5 rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container active:scale-95 transition-transform">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified_user</span>
+          <span>Login Admin</span>
+        </button>
+        <button id="snav-btn-logout" onclick="closeSlideBar(); logoutAdmin();" type="button" class="hidden w-full inline-flex items-center justify-center gap-2 px-gutter-md py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-variant active:scale-95 transition-transform">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+          <span>Keluar Admin</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Toast Container -->
+    <div id="toast-box" class="fixed bottom-4 right-4 z-[60] flex flex-col gap-gutter-sm max-w-sm"></div>
+
+    <!-- PUBLIC DASHBOARD -->
+    <main id="public-view" class="flex-1 max-w-7xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg sm:py-gutter-xl space-y-gutter-lg">
+
+      <!-- Hero Banner -->
+      <section class="anim-card-enter relative overflow-hidden bg-light-primary-container text-light-on-primary rounded-xl p-gutter-lg sm:p-gutter-xl flex flex-col lg:flex-row items-center justify-between gap-gutter-xl shadow-md">
+        <!-- Decorative floating shapes -->
+        <div class="pointer-events-none absolute -top-12 -right-12 w-48 h-48 rounded-full bg-light-on-primary/10 anim-float-slow" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute -bottom-16 left-1/3 w-36 h-36 rounded-full bg-light-secondary-container/15 anim-float-reverse" aria-hidden="true"></div>
+
+        <div class="relative z-10 space-y-gutter-md max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+            <span class="relative inline-block w-2 h-2 rounded-full bg-light-secondary text-light-secondary live-pulse-ring" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">DATA REAL-TIME</span>
+          </div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-primary text-balance">
+            Daftar Penerima Manfaat MBG
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container max-w-prose text-pretty">
+            Informasi terbuka jumlah sasaran penerima Program Makan Bergizi Gratis (MBG) Pos 5 Bakalankrapyak berdasarkan kategori kelompok sasaran.
+          </p>
+        </div>
+
+        <div class="relative z-10 bg-light-primary border border-light-on-primary-container/25 rounded-xl p-gutter-lg text-center w-full lg:w-auto min-w-[260px] shadow-lg shrink-0 transition-transform duration-spring-pop ease-spring-pop hover:scale-[1.02]">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-primary-container mb-gutter-xs">Total Seluruh Penerima</p>
+          <div class="flex items-baseline justify-center gap-gutter-sm">
+            <p id="stat-total-banner" data-design-text-token="display-lg" class="font-display text-display-lg-mobile sm:text-display-lg text-light-secondary-container tabular-nums">0</p>
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-primary">Jiwa</span>
+          </div>
+          <p id="update-time" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container mt-gutter-sm"></p>
+        </div>
+      </section>
+
+      <!-- KPI Cards -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Card Balita -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group anim-card-enter anim-delay-1 bg-light-surface-container-lowest rounded-xl p-gutter-lg shadow-sm border border-light-outline-variant hover:shadow-md hover:-translate-y-1 transition-transform transition-shadow duration-card-enter ease-card-enter flex flex-col h-full">
+          <div class="flex justify-between items-start mb-gutter-md">
+            <div class="w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center transition-transform duration-spring-pop ease-spring-pop group-hover:scale-110 group-hover:rotate-6">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">child_care</span>
+            </div>
+            <div id="pct-balita" data-design-text-token="mono-sm" class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm tabular-nums">0%</div>
+          </div>
+          <div class="mb-gutter-md">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant mb-1">KATEGORI BALITA</p>
+            <div class="flex items-baseline gap-gutter-sm">
+              <p id="stat-balita" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface tabular-nums">0</p>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Anak</span>
+            </div>
+          </div>
+          <div class="mt-auto pt-gutter-sm border-t border-light-outline-variant">
+            <div id="balita-gender-split" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex justify-between">
+              <!-- Diisi JS -->
+            </div>
+          </div>
+        </article>
+
+        <!-- Card Bumil -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group anim-card-enter anim-delay-2 bg-light-surface-container-lowest rounded-xl p-gutter-lg shadow-sm border border-light-outline-variant hover:shadow-md hover:-translate-y-1 transition-transform transition-shadow duration-card-enter ease-card-enter flex flex-col h-full">
+          <div class="flex justify-between items-start mb-gutter-md">
+            <div class="w-11 h-11 rounded-full bg-light-surface-variant text-light-primary flex items-center justify-center transition-transform duration-spring-pop ease-spring-pop group-hover:scale-110 group-hover:-rotate-6">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite</span>
+            </div>
+            <div id="pct-bumil" data-design-text-token="mono-sm" class="px-2.5 py-1 rounded-full bg-light-surface-variant text-light-primary font-mono text-mono-sm tabular-nums">0%</div>
+          </div>
+          <div class="mb-gutter-md">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant mb-1">KATEGORI IBU HAMIL</p>
+            <div class="flex items-baseline gap-gutter-sm">
+              <p id="stat-bumil" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface tabular-nums">0</p>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ibu</span>
+            </div>
+          </div>
+          <div class="mt-auto pt-gutter-sm border-t border-light-outline-variant">
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Sasaran ibu hamil terdata aktif</p>
+          </div>
+        </article>
+
+        <!-- Card Busui -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group anim-card-enter anim-delay-3 bg-light-surface-container-lowest rounded-xl p-gutter-lg shadow-sm border border-light-outline-variant hover:shadow-md hover:-translate-y-1 transition-transform transition-shadow duration-card-enter ease-card-enter flex flex-col h-full">
+          <div class="flex justify-between items-start mb-gutter-md">
+            <div class="w-11 h-11 rounded-full bg-warning-container text-on-warning-container flex items-center justify-center transition-transform duration-spring-pop ease-spring-pop group-hover:scale-110 group-hover:rotate-6">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">sentiment_satisfied</span>
+            </div>
+            <div id="pct-busui" data-design-text-token="mono-sm" class="px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container font-mono text-mono-sm tabular-nums">0%</div>
+          </div>
+          <div class="mb-gutter-md">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant mb-1">KATEGORI IBU MENYUSUI</p>
+            <div class="flex items-baseline gap-gutter-sm">
+              <p id="stat-busui" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile sm:text-headline-lg text-light-on-surface tabular-nums">0</p>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ibu</span>
+            </div>
+          </div>
+          <div class="mt-auto pt-gutter-sm border-t border-light-outline-variant">
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Sasaran ibu menyusui terdata aktif</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Distribution Bar Chart Section -->
+      <section class="anim-card-enter anim-delay-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-md mb-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">bar_chart</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Rincian Distribusi Penerima Manfaat</h2>
+          </div>
+          <span id="public-source-info" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Mode Viewer Publik</span>
+        </div>
+        <div id="public-bar-chart" class="space-y-gutter-lg">
+          <!-- Diisi JS -->
+        </div>
+      </section>
+
+      <!-- Viewer Data Table -->
+      <section data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="anim-card-enter anim-delay-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden shadow-sm">
+        <div class="p-gutter-md sm:p-gutter-lg border-b border-light-outline-variant flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Daftar Data Penerima (Mode Viewer)</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tampilan baca data penerima terverifikasi per kategori</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" role="tablist" aria-label="Kategori Penerima Viewer" class="inline-flex items-center gap-1 p-1 bg-light-surface-container border border-light-outline-variant rounded-full">
+              <button onclick="switchViewerTab(&#39;balita&#39;)" id="vtab-balita" role="tab" aria-selected="true" type="button" class="px-3.5 py-1.5 font-label text-label-sm rounded-full bg-light-surface-container-lowest text-light-primary shadow-sm whitespace-nowrap transition-transform transition-colors duration-spring-pop ease-spring-pop active:scale-95">Balita</button>
+              <button onclick="switchViewerTab(&#39;ibuHamil&#39;)" id="vtab-ibuHamil" role="tab" aria-selected="false" type="button" class="px-3.5 py-1.5 font-label text-label-sm rounded-full text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap transition-colors duration-state-change ease-state-change active:scale-95">Ibu Hamil</button>
+              <button onclick="switchViewerTab(&#39;ibuMenyusui&#39;)" id="vtab-ibuMenyusui" role="tab" aria-selected="false" type="button" class="px-3.5 py-1.5 font-label text-label-sm rounded-full text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap transition-colors duration-state-change ease-state-change active:scale-95">Ibu Menyusui</button>
+            </div>
+            <div class="relative flex-1 sm:flex-initial">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+              <input id="viewer-search-input" type="text" oninput="renderViewerTable()" placeholder="Cari Nama atau NIK..." class="w-full sm:w-64 pl-9 pr-3 py-2 font-body text-body-sm bg-light-surface-container-low border border-light-outline-variant rounded-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:ring-2 focus:ring-light-primary focus:border-light-primary transition-colors duration-state-change">
+            </div>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead id="viewer-table-head" class="bg-light-surface-container-low border-b border-light-outline-variant font-label text-label-sm uppercase text-light-on-surface-variant"></thead>
+            <tbody id="viewer-table-body" class="divide-y divide-light-outline-variant font-body text-body-sm text-light-on-surface"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- ADMIN DASHBOARD -->
+    <main id="admin-view" class="hidden flex-1 max-w-7xl w-full mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg space-y-gutter-lg">
+      <!-- Top Admin Summary & Endpoint Bar -->
+      <section data-component-id="card-action" data-component-type="card" data-component-variant="action" class="anim-card-enter bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md sm:p-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md shadow-sm">
+        <div>
+          <h1 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Dashboard Admin Pendataan MBG</h1>
+          <p id="admin-mode-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Mode Sandbox Lokal aktif (data tersimpan di browser)</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <input id="gas-url-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" class="w-full sm:w-80 px-3 py-2 font-mono text-mono-sm bg-light-surface-container-low border border-light-outline-variant rounded-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">
+          <button onclick="saveGasEndpoint()" type="button" class="px-gutter-md py-2 font-label text-label-sm rounded-md bg-light-inverse-surface text-light-inverse-on-surface hover:opacity-90 active:scale-95 transition-transform transition-opacity duration-state-change whitespace-nowrap shadow-sm">
+            Simpan URL GAS
+          </button>
+          <button onclick="loadAllData(true)" type="button" class="inline-flex items-center gap-1.5 px-gutter-md py-2 font-label text-label-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low active:scale-95 transition-transform transition-colors duration-state-change whitespace-nowrap">
+            <span id="refresh-icon" class="material-symbols-outlined text-[18px] text-light-secondary transition-transform duration-500" aria-hidden="true">refresh</span>
+            <span>Muat Ulang</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Category Tabs & Actions -->
+      <section data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="anim-card-enter anim-delay-1 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden shadow-sm">
+        <div class="p-gutter-md border-b border-light-outline-variant flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div role="tablist" aria-label="Kategori Penerima Admin" class="inline-flex items-center gap-1 p-1 bg-light-surface-container border border-light-outline-variant rounded-full self-start">
+            <button onclick="switchTab(&#39;balita&#39;)" id="tab-balita" role="tab" type="button" class="px-3.5 py-1.5 font-label text-label-sm rounded-full transition-transform transition-colors duration-spring-pop ease-spring-pop active:scale-95 whitespace-nowrap">Balita</button>
+            <button onclick="switchTab(&#39;ibuHamil&#39;)" id="tab-ibuHamil" role="tab" type="button" class="px-3.5 py-1.5 font-label text-label-sm rounded-full transition-transform transition-colors duration-spring-pop ease-spring-pop active:scale-95 whitespace-nowrap">Ibu Hamil</button>
+            <button onclick="switchTab(&#39;ibuMenyusui&#39;)" id="tab-ibuMenyusui" role="tab" type="button" class="px-3.5 py-1.5 font-label text-label-sm rounded-full transition-transform transition-colors duration-spring-pop ease-spring-pop active:scale-95 whitespace-nowrap">Ibu Menyusui</button>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <div class="relative flex-1 sm:flex-initial">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+              <input id="search-input" type="text" oninput="renderTable()" placeholder="Cari Nama atau NIK..." class="w-full sm:w-64 pl-9 pr-3 py-2 font-body text-body-sm bg-light-surface-container-low border border-light-outline-variant rounded-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">
+            </div>
+            <button onclick="exportActivePdf()" type="button" class="inline-flex items-center gap-1.5 px-gutter-md py-2 font-label text-label-sm rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low active:scale-95 transition-transform transition-colors duration-state-change whitespace-nowrap">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+              <span>Export PDF</span>
+            </button>
+            <button onclick="openFormModal()" type="button" class="inline-flex items-center gap-1.5 px-gutter-md py-2 font-label text-label-sm rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container hover:-translate-y-0.5 active:scale-95 transition-transform transition-colors duration-spring-pop ease-spring-pop whitespace-nowrap shadow-sm">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+              <span>Tambah Data</span>
+            </button>
+          </div>
+        </div>
+        <!-- Data Table -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead id="table-head" class="bg-light-surface-container-low border-b border-light-outline-variant font-label text-label-sm uppercase text-light-on-surface-variant"></thead>
+            <tbody id="table-body" class="divide-y divide-light-outline-variant font-body text-body-sm text-light-on-surface"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- LOGIN MODAL -->
+    <div id="login-modal" onclick="if (event.target === this) closeLoginModal()" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md">
+      <div id="login-modal-card" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" role="dialog" aria-modal="true" aria-labelledby="login-modal-title" class="anim-modal-pop bg-light-surface-container-lowest border border-light-outline-variant rounded-xl w-full max-w-sm p-gutter-lg space-y-gutter-md shadow-2xl">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">verified_user</span>
+            <h3 id="login-modal-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Login Admin MBG</h3>
+          </div>
+          <button onclick="closeLoginModal()" type="button" aria-label="Tutup dialog" class="w-8 h-8 rounded-full inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container active:scale-90 transition-transform transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <form id="login-form" onsubmit="event.preventDefault(); handleLogin(event); return false;" class="space-y-gutter-md" novalidate>
+          <div>
+            <label for="login-user" class="block font-label text-label-sm text-light-on-surface-variant mb-1">Username</label>
+            <input id="login-user" type="text" required autocomplete="username" placeholder="Masukkan username" onkeydown="if (event.key === &#39;Enter&#39;) { event.preventDefault(); handleLogin(event); }" class="w-full px-3 py-2 font-body text-body-md bg-light-surface-container-low border border-light-outline-variant rounded-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">
+          </div>
+          <div>
+            <label for="login-pass" class="block font-label text-label-sm text-light-on-surface-variant mb-1">Password</label>
+            <div class="relative">
+              <input id="login-pass" type="password" required autocomplete="current-password" placeholder="Masukkan password" onkeydown="if (event.key === &#39;Enter&#39;) { event.preventDefault(); handleLogin(event); }" class="w-full pl-3 pr-10 py-2 font-body text-body-md bg-light-surface-container-low border border-light-outline-variant rounded-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary">
+              <button type="button" onclick="togglePasswordVisibility()" aria-label="Tampilkan atau sembunyikan password" class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container transition-colors">
+                <span id="login-pass-eye" class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+          <p id="login-error" class="hidden px-3 py-2 rounded-md bg-light-error-container text-light-on-error-container font-body text-body-sm font-medium"></p>
+          <div class="pt-gutter-xs flex justify-end gap-gutter-sm">
+            <button type="button" onclick="closeLoginModal()" class="px-gutter-md py-2 font-label text-label-lg rounded-md border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low active:scale-95 transition-transform">Batal</button>
+            <button id="btn-login-submit" type="button" onclick="handleLogin(event)" class="px-gutter-md py-2 font-label text-label-lg rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-95 transition-transform shadow-sm">Masuk</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- CRUD FORM MODAL -->
+    <div id="form-modal" class="hidden fixed inset-0 z-40 bg-light-on-surface/50 flex items-center justify-center p-gutter-md overflow-y-auto">
+      <div data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" role="dialog" aria-modal="true" class="anim-modal-pop bg-light-surface-container-lowest border border-light-outline-variant rounded-xl w-full max-w-xl p-gutter-lg space-y-gutter-md my-8 shadow-2xl">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+          <h3 id="form-modal-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Tambah Data</h3>
+          <button onclick="closeFormModal()" type="button" aria-label="Tutup dialog" class="w-8 h-8 rounded-full inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container active:scale-90 transition-transform transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div id="autofill-banner" class="hidden bg-light-secondary-container border border-light-secondary/30 text-light-on-secondary-container rounded-md p-3 font-body text-body-sm"></div>
+        <div id="hpht-warning-banner" class="hidden bg-warning-container border border-warning/30 text-on-warning-container rounded-md p-3 font-body text-body-sm flex items-start gap-2">
+          <span class="material-symbols-outlined text-[18px] text-warning shrink-0 mt-0.5" aria-hidden="true">warning</span>
+          <span id="hpht-warning-text"></span>
+        </div>
+
+        <form id="record-form" onsubmit="handleFormSubmit(event)" class="space-y-gutter-md"></form>
+      </div>
+    </div>
+
+    <!-- DUPLICATE WARNING MODAL -->
+    <div id="duplicate-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/60 flex items-center justify-center p-gutter-md">
+      <div role="alertdialog" aria-modal="true" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" class="anim-modal-pop bg-light-surface-container-lowest border border-light-outline-variant rounded-xl w-full max-w-sm p-gutter-lg shadow-2xl space-y-gutter-md">
+        <div class="flex flex-col items-center text-center space-y-gutter-sm">
+          <div class="w-12 h-12 rounded-full bg-warning-container text-on-warning-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">warning</span>
+          </div>
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Peringatan Duplikasi Data</h3>
+          <p id="duplicate-modal-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></p>
+          <p data-design-text-token="body-md" class="font-body text-body-md font-semibold text-light-on-surface pt-1">Apakah Anda yakin tetap ingin menyimpan data yang sama persis ini?</p>
+        </div>
+        <div class="pt-gutter-sm flex justify-center gap-gutter-sm">
+          <button type="button" onclick="cancelDuplicateSave()" class="flex-1 px-gutter-md py-2.5 font-label text-label-lg rounded-md border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low active:scale-95 transition-transform">
+            Batal Simpan
+          </button>
+          <button type="button" onclick="confirmDuplicateSave()" class="flex-1 px-gutter-md py-2.5 font-label text-label-lg rounded-md bg-warning text-on-warning hover:opacity-90 active:scale-95 transition-transform shadow-sm">
+            Tetap Simpan
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <datalist id="mother-names-list"></datalist>
+    <datalist id="child-names-list"></datalist>
+  </div>
+
+  <script>
+    const INITIAL_DATA = {
+      balita: [
+        { id: 'MBG-BLT001', namaBalita: 'Arka Pratama', tglLahirBalita: '2024-03-14', gender: 'L', nikBalita: '3273011403240001', namaIbu: 'Siti Aminah', nikIbu: '3273015208940003' },
+        { id: 'MBG-BLT002', namaBalita: 'Nayla Putri', tglLahirBalita: '2023-11-02', gender: 'P', nikBalita: '3273014211230002', namaIbu: 'Dewi Lestari', nikIbu: '3273016405920007' }
+      ],
+      ibuHamil: [
+        { id: 'MBG-IHM001', namaIbuHamil: 'Ratna Sari', tglLahirIbuHamil: '1995-04-12', gender: 'P', nikIbuHamil: '3273015204950002', hpht: '2026-06-15' }
+      ],
+      ibuMenyusui: [
+        { id: 'MBG-IMS001', namaIbuMenyusui: 'Siti Aminah', tglLahirIbu: '1994-08-12', gender: 'P', nikIbu: '3273015208940003', namaAnak: 'Arka Pratama', nikAnak: '3273011403240001', tglLahirAnak: '2024-03-14' }
+      ]
+    };
+
+    const LS_URL = 'mbg_gas_endpoint_url';
+    const LS_DATA = 'mbg_sandbox_dataset_v1';
+
+    function safeStorageGet(key) {
+      try { return localStorage.getItem(key); } catch (_) { return null; }
+    }
+    function safeStorageSet(key, val) {
+      try { localStorage.setItem(key, val); } catch (_) {}
+    }
+    function safeStorageRemove(key) {
+      try { localStorage.removeItem(key); } catch (_) {}
+    }
+
+    let gasUrl = safeStorageGet(LS_URL) || 'https://script.google.com/macros/s/AKfycbzScvVZH9l2UhjC5ku51vHrdrmNGQQsJORyd-P_iyBFGWvzFGfhPIeazCw1hH-OVn7stQ/exec';
+    let activeTab = 'balita';
+    let viewerTab = 'balita';
+    let editingId = null;
+    let pendingDuplicateRecord = null;
+    let dataset = JSON.parse(JSON.stringify(INITIAL_DATA));
+
+    function animateCountUp(el, targetValue, suffix = '', duration = 700) {
+      if (!el) return;
+      const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const startVal = parseInt(el.dataset.currentVal || '0', 10) || 0;
+      el.dataset.currentVal = String(targetValue);
+      if (prefersReduced || startVal === targetValue) {
+        el.textContent = targetValue + suffix;
+        return;
+      }
+      const startTime = performance.now();
+      function tick(now) {
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = Math.round(startVal + (targetValue - startVal) * eased);
+        el.textContent = current + suffix;
+        if (progress < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+
+    function showToast(text, type = 'info') {
+      const box = document.getElementById('toast-box');
+      const el = document.createElement('div');
+      const palette = type === 'error'
+        ? 'bg-light-error text-light-on-error'
+        : type === 'success'
+        ? 'bg-light-secondary text-light-on-secondary'
+        : 'bg-light-inverse-surface text-light-inverse-on-surface';
+      el.className = palette + ' anim-toast-in px-gutter-md py-3 rounded-md font-label text-label-sm shadow-lg';
+      el.textContent = text;
+      box.appendChild(el);
+      setTimeout(() => {
+        el.style.transition = 'opacity 250ms ease, transform 250ms ease';
+        el.style.opacity = '0';
+        el.style.transform = 'translateX(16px)';
+        setTimeout(() => el.remove(), 260);
+      }, 3200);
+    }
+
+    function maskNik(val) {
+      const str = String(val || '');
+      if (str.length <= 4) return str;
+      return str.substring(0, 4) + 'x'.repeat(str.length - 4);
+    }
+    function sanitizeNik(val) {
+      return String(val || '').replace(/\D/g, '').slice(0, 16);
+    }
+    function normName(val) {
+      return String(val || '').trim().toLowerCase().replace(/\s+/g, ' ');
+    }
+    function genId() {
+      return 'MBG-' + Date.now().toString(36).toUpperCase().slice(-5) + Math.random().toString(36).substring(2, 6).toUpperCase();
+    }
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, function(m) {
+        return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m];
+      });
+    }
+
+    function buildCrossIndex() {
+      const mothers = {};
+      const children = {};
+      const put = (map, nama, nik, tgl, src) => {
+        const k = normName(nama);
+        if (!k) return;
+        if (!map[k]) map[k] = { nama: nama.trim(), nik: nik || '', tglLahir: tgl || '', source: src };
+        else {
+          if (!map[k].nik && nik) map[k].nik = nik;
+          if (!map[k].tglLahir && tgl) map[k].tglLahir = tgl;
+        }
+      };
+      dataset.ibuHamil.forEach(r => put(mothers, r.namaIbuHamil, r.nikIbuHamil, r.tglLahirIbuHamil, 'Ibu Hamil'));
+      dataset.ibuMenyusui.forEach(r => {
+        put(mothers, r.namaIbuMenyusui, r.nikIbu, r.tglLahirIbu, 'Ibu Menyusui');
+        put(children, r.namaAnak, r.nikAnak, r.tglLahirAnak, 'Ibu Menyusui');
+      });
+      dataset.balita.forEach(r => {
+        put(mothers, r.namaIbu, r.nikIbu, '', 'Balita');
+        put(children, r.namaBalita, r.nikBalita, r.tglLahirBalita, 'Balita');
+      });
+      return { mothers, children };
+    }
+
+    function refreshDatalists() {
+      const idx = buildCrossIndex();
+      document.getElementById('mother-names-list').innerHTML = Object.values(idx.mothers)
+        .map(m => '<option value="' + escapeHtml(m.nama) + '"></option>').join('');
+      document.getElementById('child-names-list').innerHTML = Object.values(idx.children)
+        .map(c => '<option value="' + escapeHtml(c.nama) + '"></option>').join('');
+    }
+
+    async function loadAllData(userTriggered = false) {
+      const refreshIcon = document.getElementById('refresh-icon');
+      if (userTriggered && refreshIcon) {
+        refreshIcon.classList.add('animate-spin');
+      }
+      try {
+        if (!gasUrl.trim()) {
+          const raw = safeStorageGet(LS_DATA);
+          dataset = raw ? JSON.parse(raw) : JSON.parse(JSON.stringify(INITIAL_DATA));
+          if (!raw) safeStorageSet(LS_DATA, JSON.stringify(dataset));
+        } else {
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), 5000);
+          const res = await fetch(gasUrl.trim(), { method: 'GET', redirect: 'follow', signal: controller.signal });
+          clearTimeout(timer);
+          const json = await res.json();
+          if (json.error) throw new Error(json.error);
+          dataset = {
+            balita: json.balita || [],
+            ibuHamil: json.ibuHamil || [],
+            ibuMenyusui: json.ibuMenyusui || []
+          };
+        }
+        renderPublic();
+        renderTable();
+        refreshDatalists();
+      } catch (err) {
+        if (userTriggered) {
+          showToast('Menggunakan data lokal: ' + err.message, 'info');
+        }
+        renderPublic();
+        renderTable();
+        refreshDatalists();
+      } finally {
+        if (refreshIcon) {
+          setTimeout(() => refreshIcon.classList.remove('animate-spin'), 450);
+        }
+      }
+    }
+
+    function renderPublic() {
+      const bList = dataset.balita || [];
+      const hList = dataset.ibuHamil || [];
+      const mList = dataset.ibuMenyusui || [];
+      const b = bList.length;
+      const h = hList.length;
+      const m = mList.length;
+      const total = b + h + m;
+
+      animateCountUp(document.getElementById('stat-total-banner'), total, '', 850);
+
+      const now = new Date();
+      const timeStr = now.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }) + ' WIB';
+      document.getElementById('update-time').textContent = 'Diperbarui pukul ' + timeStr;
+
+      animateCountUp(document.getElementById('stat-balita'), b, '', 700);
+      animateCountUp(document.getElementById('stat-bumil'), h, '', 760);
+      animateCountUp(document.getElementById('stat-busui'), m, '', 820);
+
+      document.getElementById('public-source-info').textContent = gasUrl.trim() ? 'Mode Viewer Publik' : 'Mode Viewer Publik (Lokal)';
+      document.getElementById('admin-mode-desc').textContent = gasUrl.trim()
+        ? 'Terhubung ke Google Apps Script Endpoint'
+        : 'Mode Sandbox Lokal aktif (data tersimpan di browser)';
+
+      const pB = total > 0 ? Math.round((b / total) * 100) : 0;
+      const pH = total > 0 ? Math.round((h / total) * 100) : 0;
+      const pM = total > 0 ? Math.round((m / total) * 100) : 0;
+
+      animateCountUp(document.getElementById('pct-balita'), pB, '%', 700);
+      animateCountUp(document.getElementById('pct-bumil'), pH, '%', 760);
+      animateCountUp(document.getElementById('pct-busui'), pM, '%', 820);
+
+      const bL = bList.filter(x => x.gender === 'L').length;
+      const bP = bList.filter(x => x.gender === 'P').length;
+      document.getElementById('balita-gender-split').innerHTML =
+        '<span>Laki-laki: <strong class="text-light-secondary font-semibold tabular-nums">' + bL + '</strong></span>' +
+        '<span>Perempuan: <strong class="text-light-primary font-semibold tabular-nums">' + bP + '</strong></span>';
+
+      document.getElementById('public-bar-chart').innerHTML =
+        '<div>' +
+          '<div class="flex justify-between font-label text-label-lg text-light-on-surface mb-gutter-sm">' +
+            '<span>Balita</span>' +
+            '<span class="font-mono text-mono-sm text-light-secondary tabular-nums">' + b + ' Orang (' + pB + '%)</span>' +
+          '</div>' +
+          '<div class="w-full bg-light-surface-container h-3.5 rounded-full overflow-hidden">' +
+            '<div class="relative overflow-hidden bg-light-secondary h-full rounded-full anim-bar-grow bar-sheen" style="width: ' + pB + '%"></div>' +
+          '</div>' +
+        '</div>' +
+        '<div>' +
+          '<div class="flex justify-between font-label text-label-lg text-light-on-surface mb-gutter-sm">' +
+            '<span>Ibu Hamil</span>' +
+            '<span class="font-mono text-mono-sm text-light-primary tabular-nums">' + h + ' Orang (' + pH + '%)</span>' +
+          '</div>' +
+          '<div class="w-full bg-light-surface-container h-3.5 rounded-full overflow-hidden">' +
+            '<div class="relative overflow-hidden bg-light-primary-container h-full rounded-full anim-bar-grow bar-sheen" style="width: ' + pH + '%; animation-delay: 140ms;"></div>' +
+          '</div>' +
+        '</div>' +
+        '<div>' +
+          '<div class="flex justify-between font-label text-label-lg text-light-on-surface mb-gutter-sm">' +
+            '<span>Ibu Menyusui</span>' +
+            '<span class="font-mono text-mono-sm text-warning tabular-nums">' + m + ' Orang (' + pM + '%)</span>' +
+          '</div>' +
+          '<div class="w-full bg-light-surface-container h-3.5 rounded-full overflow-hidden">' +
+            '<div class="relative overflow-hidden bg-warning h-full rounded-full anim-bar-grow bar-sheen" style="width: ' + pM + '%; animation-delay: 240ms;"></div>' +
+          '</div>' +
+        '</div>';
+
+      const snavBalita = document.getElementById('snav-cnt-balita');
+      const snavBumil = document.getElementById('snav-cnt-bumil');
+      const snavBusui = document.getElementById('snav-cnt-busui');
+      if (snavBalita) snavBalita.textContent = b;
+      if (snavBumil) snavBumil.textContent = h;
+      if (snavBusui) snavBusui.textContent = m;
+
+      renderViewerTable();
+    }
+
+    function switchViewerTab(tab) {
+      viewerTab = tab;
+      ['balita', 'ibuHamil', 'ibuMenyusui'].forEach(t => {
+        const btn = document.getElementById('vtab-' + t);
+        const isActive = t === tab;
+        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        btn.className = isActive
+          ? 'px-3.5 py-1.5 font-label text-label-sm rounded-full bg-light-surface-container-lowest text-light-primary shadow-sm whitespace-nowrap transition-transform transition-colors duration-spring-pop ease-spring-pop active:scale-95'
+          : 'px-3.5 py-1.5 font-label text-label-sm rounded-full text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap transition-colors duration-state-change ease-state-change active:scale-95';
+      });
+      renderViewerTable();
+    }
+
+    function renderViewerTable() {
+      const head = document.getElementById('viewer-table-head');
+      const body = document.getElementById('viewer-table-body');
+      const q = (document.getElementById('viewer-search-input').value || '').trim().toLowerCase();
+      const allRows = dataset[viewerTab] || [];
+      const rows = !q ? allRows : allRows.filter(r => Object.values(r).some(v => String(v || '').toLowerCase().includes(q)));
+
+      let cols = [];
+      if (viewerTab === 'balita') {
+        cols = ['No.', 'Nama Lengkap Balita', 'Tgl Lahir', 'Gender', 'NIK Balita', 'Nama Ibu', 'NIK Ibu'];
+      } else if (viewerTab === 'ibuHamil') {
+        cols = ['No.', 'Nama Lengkap Ibu Hamil', 'Tgl Lahir', 'Gender', 'NIK Ibu Hamil', 'HPHT'];
+      } else {
+        cols = ['No.', 'Nama Ibu Menyusui', 'Tgl Lahir Ibu', 'Gender', 'NIK Ibu', 'Nama Anak', 'NIK Anak', 'Tgl Lahir Anak'];
+      }
+
+      head.innerHTML = '<tr>' + cols.map(c => '<th scope="col" class="px-gutter-md py-3 whitespace-nowrap">' + c + '</th>').join('') + '</tr>';
+
+      if (rows.length === 0) {
+        body.innerHTML = '<tr><td colspan="' + cols.length + '" class="px-gutter-md py-8 text-center text-light-on-surface-variant">Belum ada data yang sesuai.</td></tr>';
+        return;
+      }
+
+      body.innerHTML = rows.map((r, idx) => {
+        let cells = [];
+        if (viewerTab === 'balita') {
+          cells = [idx + 1, r.namaBalita, r.tglLahirBalita, r.gender, maskNik(r.nikBalita), r.namaIbu, maskNik(r.nikIbu)];
+        } else if (viewerTab === 'ibuHamil') {
+          cells = [idx + 1, r.namaIbuHamil, r.tglLahirIbuHamil, r.gender, maskNik(r.nikIbuHamil), r.hpht];
+        } else {
+          cells = [idx + 1, r.namaIbuMenyusui, r.tglLahirIbu, r.gender, maskNik(r.nikIbu), r.namaAnak, maskNik(r.nikAnak), r.tglLahirAnak];
+        }
+        const tdHtml = cells.map((c, i) => '<td class="px-gutter-md py-3 whitespace-nowrap ' + (i === 0 || String(c).length === 16 ? 'font-mono text-mono-sm text-light-on-surface-variant tabular-nums' : '') + '">' + escapeHtml(c || '-') + '</td>').join('');
+        const delay = Math.min(idx * 35, 350);
+        return '<tr class="anim-row-in hover:bg-light-surface-container-low transition-colors duration-state-change" style="animation-delay:' + delay + 'ms">' + tdHtml + '</tr>';
+      }).join('');
+    }
+
+    function saveGasEndpoint() {
+      gasUrl = document.getElementById('gas-url-input').value.trim();
+      if (gasUrl) safeStorageSet(LS_URL, gasUrl);
+      else safeStorageRemove(LS_URL);
+      showToast(gasUrl ? 'URL GAS disimpan. Memuat ulang data...' : 'Beralih ke Sandbox Lokal.', 'success');
+      loadAllData(true);
+    }
+
+    let isAdminLoggedIn = false;
+
+    function openSlideBar() {
+      const sb = document.getElementById('slide-bar');
+      const bd = document.getElementById('slide-bar-backdrop');
+      const toggleBtn = document.getElementById('btn-sidebar-toggle');
+      const icon = document.getElementById('sidebar-toggle-icon');
+      if (bd) bd.classList.remove('hidden');
+      if (sb) {
+        sb.classList.remove('-translate-x-full');
+        sb.classList.add('translate-x-0');
+      }
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
+      if (icon) icon.textContent = 'menu_open';
+    }
+
+    function closeSlideBar() {
+      const sb = document.getElementById('slide-bar');
+      const bd = document.getElementById('slide-bar-backdrop');
+      const toggleBtn = document.getElementById('btn-sidebar-toggle');
+      const icon = document.getElementById('sidebar-toggle-icon');
+      if (sb) {
+        sb.classList.add('-translate-x-full');
+        sb.classList.remove('translate-x-0');
+      }
+      if (bd) bd.classList.add('hidden');
+      if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'false');
+      if (icon) icon.textContent = 'menu';
+    }
+
+    function toggleSlideBar() {
+      const sb = document.getElementById('slide-bar');
+      if (sb && sb.classList.contains('-translate-x-full')) {
+        openSlideBar();
+      } else {
+        closeSlideBar();
+      }
+    }
+
+    function syncSidebarActiveState(view) {
+      const pubBtn = document.getElementById('snav-public');
+      const admBtn = document.getElementById('snav-admin');
+      const activeCls = 'w-full flex items-center gap-3 px-3 py-2.5 rounded-md bg-light-surface-variant text-light-primary font-label text-label-lg transition-colors duration-state-change';
+      const inactiveCls = 'w-full flex items-center gap-3 px-3 py-2.5 rounded-md text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg transition-colors duration-state-change';
+      if (pubBtn) pubBtn.className = view === 'public' ? activeCls : inactiveCls;
+      if (admBtn) admBtn.className = view === 'admin' ? activeCls : inactiveCls;
+    }
+
+    function navigateFromSidebar(target) {
+      closeSlideBar();
+      if (target === 'public') {
+        document.getElementById('admin-view').classList.add('hidden');
+        document.getElementById('public-view').classList.remove('hidden');
+        syncSidebarActiveState('public');
+        renderPublic();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else if (target === 'admin') {
+        if (isAdminLoggedIn) {
+          document.getElementById('public-view').classList.add('hidden');
+          document.getElementById('admin-view').classList.remove('hidden');
+          syncSidebarActiveState('admin');
+          switchTab(activeTab);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+          openLoginModal();
+          showToast('Silakan login admin terlebih dahulu.', 'info');
+        }
+      } else if (target.startsWith('cat-')) {
+        const cat = target.replace('cat-', '');
+        if (isAdminLoggedIn) {
+          document.getElementById('public-view').classList.add('hidden');
+          document.getElementById('admin-view').classList.remove('hidden');
+          syncSidebarActiveState('admin');
+          switchTab(cat);
+          const tbl = document.getElementById('search-input');
+          if (tbl) tbl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          document.getElementById('admin-view').classList.add('hidden');
+          document.getElementById('public-view').classList.remove('hidden');
+          syncSidebarActiveState('public');
+          switchViewerTab(cat);
+          const vtbl = document.getElementById('viewer-search-input');
+          if (vtbl) vtbl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+    }
+
+    function togglePasswordVisibility() {
+      const passInput = document.getElementById('login-pass');
+      const eyeIcon = document.getElementById('login-pass-eye');
+      if (!passInput || !eyeIcon) return;
+      if (passInput.type === 'password') {
+        passInput.type = 'text';
+        eyeIcon.textContent = 'visibility_off';
+      } else {
+        passInput.type = 'password';
+        eyeIcon.textContent = 'visibility';
+      }
+    }
+
+    function triggerLoginError(msg) {
+      const err = document.getElementById('login-error');
+      const card = document.getElementById('login-modal-card');
+      if (err) {
+        err.textContent = msg;
+        err.classList.remove('hidden');
+      }
+      if (card) {
+        card.classList.remove('anim-shake');
+        void card.offsetWidth;
+        card.classList.add('anim-shake');
+      }
+    }
+
+    function openLoginModal() {
+      const err = document.getElementById('login-error');
+      const passEl = document.getElementById('login-pass');
+      const eyeIcon = document.getElementById('login-pass-eye');
+      if (err) err.classList.add('hidden');
+      if (passEl) passEl.type = 'password';
+      if (eyeIcon) eyeIcon.textContent = 'visibility';
+      document.getElementById('login-modal').classList.remove('hidden');
+      setTimeout(() => {
+        const userEl = document.getElementById('login-user');
+        if (userEl) userEl.focus();
+      }, 60);
+    }
+
+    function closeLoginModal() {
+      document.getElementById('login-modal').classList.add('hidden');
+    }
+
+    const LS_AUTH = 'mbg_admin_session_v1';
+
+    function applyAdminUiState(loggedIn) {
+      isAdminLoggedIn = loggedIn;
+      const pubView = document.getElementById('public-view');
+      const admView = document.getElementById('admin-view');
+      const btnLogin = document.getElementById('btn-login-open');
+      const btnLogout = document.getElementById('btn-logout');
+      const snavLogin = document.getElementById('snav-btn-login');
+      const snavLogout = document.getElementById('snav-btn-logout');
+
+      if (loggedIn) {
+        if (pubView) pubView.classList.add('hidden');
+        if (admView) admView.classList.remove('hidden');
+        if (btnLogin) btnLogin.classList.add('hidden');
+        if (btnLogout) btnLogout.classList.remove('hidden');
+        if (snavLogin) snavLogin.classList.add('hidden');
+        if (snavLogout) snavLogout.classList.remove('hidden');
+        syncSidebarActiveState('admin');
+        const gasInput = document.getElementById('gas-url-input');
+        if (gasInput) gasInput.value = gasUrl;
+        switchTab(activeTab);
+      } else {
+        if (admView) admView.classList.add('hidden');
+        if (pubView) pubView.classList.remove('hidden');
+        if (btnLogout) btnLogout.classList.add('hidden');
+        if (btnLogin) btnLogin.classList.remove('hidden');
+        if (snavLogout) snavLogout.classList.add('hidden');
+        if (snavLogin) snavLogin.classList.remove('hidden');
+        syncSidebarActiveState('public');
+        renderPublic();
+      }
+    }
+
+    function handleLogin(e) {
+      if (e && typeof e.preventDefault === 'function') e.preventDefault();
+      const userEl = document.getElementById('login-user');
+      const passEl = document.getElementById('login-pass');
+      const user = (userEl ? userEl.value : '').trim().toLowerCase();
+      const pass = (passEl ? passEl.value : '').trim();
+      if (!user || !pass) {
+        triggerLoginError('Username dan password wajib diisi.');
+        return false;
+      }
+      if (user === 'admin' && pass === '123') {
+        safeStorageSet(LS_AUTH, '1');
+        closeLoginModal();
+        if (userEl) userEl.value = '';
+        if (passEl) passEl.value = '';
+        applyAdminUiState(true);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        showToast('Login admin berhasil.', 'success');
+      } else {
+        triggerLoginError('Username atau password salah.');
+      }
+      return false;
+    }
+
+    function logoutAdmin() {
+      safeStorageRemove(LS_AUTH);
+      applyAdminUiState(false);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      showToast('Berhasil keluar dari mode Admin.', 'info');
+    }
+
+    function switchTab(tab) {
+      activeTab = tab;
+      ['balita', 'ibuHamil', 'ibuMenyusui'].forEach(t => {
+        const btn = document.getElementById('tab-' + t);
+        const isActive = t === tab;
+        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        btn.className = isActive
+          ? 'px-3.5 py-1.5 font-label text-label-sm rounded-full bg-light-surface-container-lowest text-light-primary shadow-sm whitespace-nowrap transition-transform transition-colors duration-spring-pop ease-spring-pop active:scale-95'
+          : 'px-3.5 py-1.5 font-label text-label-sm rounded-full text-light-on-surface-variant hover:text-light-on-surface whitespace-nowrap transition-colors duration-state-change ease-state-change active:scale-95';
+      });
+      renderTable();
+    }
+
+    function getFilteredRecords() {
+      const q = (document.getElementById('search-input').value || '').trim().toLowerCase();
+      const rows = dataset[activeTab] || [];
+      if (!q) return rows;
+      return rows.filter(r => Object.values(r).some(v => String(v || '').toLowerCase().includes(q)));
+    }
+
+    function renderTable() {
+      const head = document.getElementById('table-head');
+      const body = document.getElementById('table-body');
+      const rows = getFilteredRecords();
+
+      let cols = [];
+      if (activeTab === 'balita') {
+        cols = ['No.', 'Nama Lengkap Balita', 'Tgl Lahir', 'Gender', 'NIK Balita', 'Nama Ibu', 'NIK Ibu', 'Aksi'];
+      } else if (activeTab === 'ibuHamil') {
+        cols = ['No.', 'Nama Lengkap Ibu Hamil', 'Tgl Lahir', 'Gender', 'NIK Ibu Hamil', 'HPHT', 'Aksi'];
+      } else {
+        cols = ['No.', 'Nama Ibu Menyusui', 'Tgl Lahir Ibu', 'Gender', 'NIK Ibu', 'Nama Anak', 'NIK Anak', 'Tgl Lahir Anak', 'Aksi'];
+      }
+
+      head.innerHTML = '<tr>' + cols.map(c => '<th scope="col" class="px-gutter-md py-3 whitespace-nowrap">' + c + '</th>').join('') + '</tr>';
+
+      if (rows.length === 0) {
+        body.innerHTML = '<tr><td colspan="' + cols.length + '" class="px-gutter-md py-8 text-center text-light-on-surface-variant">Belum ada data yang sesuai.</td></tr>';
+        return;
+      }
+
+      body.innerHTML = rows.map((r, idx) => {
+        let cells = [];
+        if (activeTab === 'balita') {
+          cells = [idx + 1, r.namaBalita, r.tglLahirBalita, r.gender, r.nikBalita, r.namaIbu, r.nikIbu];
+        } else if (activeTab === 'ibuHamil') {
+          cells = [idx + 1, r.namaIbuHamil, r.tglLahirIbuHamil, r.gender, r.nikIbuHamil, r.hpht];
+        } else {
+          cells = [idx + 1, r.namaIbuMenyusui, r.tglLahirIbu, r.gender, r.nikIbu, r.namaAnak, r.nikAnak, r.tglLahirAnak];
+        }
+        const tdHtml = cells.map((c, i) => '<td class="px-gutter-md py-3 whitespace-nowrap ' + (i === 0 || String(c).length === 16 ? 'font-mono text-mono-sm text-light-on-surface-variant tabular-nums' : '') + '">' + escapeHtml(c || '-') + '</td>').join('');
+        const delay = Math.min(idx * 35, 350);
+        return '<tr class="anim-row-in hover:bg-light-surface-container-low transition-colors duration-state-change" style="animation-delay:' + delay + 'ms">' + tdHtml +
+          '<td class="px-gutter-md py-3 whitespace-nowrap flex items-center gap-3">' +
+            '<button onclick="openFormModal(\'' + escapeHtml(r.id) + '\')" type="button" class="text-light-secondary hover:underline font-label text-label-sm">Edit</button>' +
+            '<button onclick="deleteRecord(\'' + escapeHtml(r.id) + '\')" type="button" class="text-light-error hover:underline font-label text-label-sm">Hapus</button>' +
+          '</td></tr>';
+      }).join('');
+    }
+
+    function nikFieldHtml(id, label, value) {
+      const len = (value || '').length;
+      return '<div>' +
+        '<div class="flex justify-between items-center mb-1">' +
+          '<label class="font-label text-label-sm text-light-on-surface-variant">' + label + '</label>' +
+          '<span id="cnt-' + id + '" class="font-mono text-mono-sm tabular-nums ' + (len === 16 ? 'text-light-secondary font-semibold' : 'text-warning') + '">' + len + '/16</span>' +
+        '</div>' +
+        '<input id="' + id + '" type="text" inputmode="numeric" maxlength="16" required value="' + escapeHtml(value || '') + '" oninput="onNikInput(this, \'cnt-' + id + '\')" class="w-full px-3 py-2 font-mono text-mono-sm bg-light-surface-container-low border border-light-outline-variant rounded-md text-light-on-surface focus:outline-none focus:ring-2 focus:ring-light-primary" />' +
+      '</div>';
+    }
+
+    function onNikInput(input, cntId) {
+      input.value = sanitizeNik(input.value);
+      const len = input.value.length;
+      const el = document.getElementById(cntId);
+      el.textContent = len + '/16';
+      el.className = 'font-mono text-mono-sm tabular-nums ' + (len === 16 ? 'text-light-secondary font-semibold' : 'text-warning');
+    }
+
+    function checkHphtInput() {
+      const hphtEl = document.getElementById('f-hpht');
+      if (!hphtEl) return;
+      const banner = document.getElementById('hpht-warning-banner');
+      const txt = document.getElementById('hpht-warning-text');
+      const val = hphtEl.value;
+      if (!val) { banner.classList.add('hidden'); return; }
+      const [y, m, d] = val.split('-').map(Number);
+      const dt = new Date(y, m - 1, d);
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const cutoff = new Date(today.getFullYear(), today.getMonth() - 11, today.getDate());
+      if (dt < cutoff) {
+        txt.textContent = 'Peringatan: Tanggal HPHT melebihi batas maksimal 11 bulan ke belakang.';
+        banner.classList.remove('hidden');
+      } else {
+        banner.classList.add('hidden');
+      }
+    }
+
+    function triggerCrossAutofill(kind, nameVal) {
+      const idx = buildCrossIndex();
+      const map = kind === 'mother' ? idx.mothers : idx.children;
+      const match = map[normName(nameVal)];
+      if (!match) return;
+      const banner = document.getElementById('autofill-banner');
+      if (kind === 'mother') {
+        if (activeTab === 'balita' && match.nik) {
+          const nikEl = document.getElementById('f-nikIbu');
+          if (nikEl) { nikEl.value = sanitizeNik(match.nik); onNikInput(nikEl, 'cnt-f-nikIbu'); }
+        } else if (activeTab === 'ibuHamil') {
+          const nikEl = document.getElementById('f-nikIbuHamil');
+          const tglEl = document.getElementById('f-tglLahirIbuHamil');
+          if (nikEl && match.nik) { nikEl.value = sanitizeNik(match.nik); onNikInput(nikEl, 'cnt-f-nikIbuHamil'); }
+          if (tglEl && match.tglLahir) tglEl.value = match.tglLahir;
+        } else if (activeTab === 'ibuMenyusui') {
+          const nikEl = document.getElementById('f-nikIbu');
+          const tglEl = document.getElementById('f-tglLahirIbu');
+          if (nikEl && match.nik) { nikEl.value = sanitizeNik(match.nik); onNikInput(nikEl, 'cnt-f-nikIbu'); }
+          if (tglEl && match.tglLahir) tglEl.value = match.tglLahir;
+        }
+      } else {
+        if (activeTab === 'balita') {
+          const nikEl = document.getElementById('f-nikBalita');
+          const tglEl = document.getElementById('f-tglLahirBalita');
+          if (nikEl && match.nik) { nikEl.value = sanitizeNik(match.nik); onNikInput(nikEl, 'cnt-f-nikBalita'); }
+          if (tglEl && match.tglLahir) tglEl.value = match.tglLahir;
+        } else if (activeTab === 'ibuMenyusui') {
+          const nikEl = document.getElementById('f-nikAnak');
+          const tglEl = document.getElementById('f-tglLahirAnak');
+          if (nikEl && match.nik) { nikEl.value = sanitizeNik(match.nik); onNikInput(nikEl, 'cnt-f-nikAnak'); }
+          if (tglEl && match.tglLahir) tglEl.value = match.tglLahir;
+        }
+      }
+      banner.textContent = 'Auto-fill lintas sheet: NIK & Tanggal Lahir terisi otomatis dari data "' + match.source + '".';
+      banner.classList.remove('hidden');
+    }
+
+    function openFormModal(id = null) {
+      editingId = id;
+      pendingDuplicateRecord = null;
+      const existing = id ? (dataset[activeTab] || []).find(r => r.id === id) : {};
+      document.getElementById('form-modal-title').textContent = id ? 'Edit Data Penerima' : 'Tambah Data Penerima';
+      document.getElementById('autofill-banner').classList.add('hidden');
+      document.getElementById('hpht-warning-banner').classList.add('hidden');
+
+      const form = document.getElementById('record-form');
+      const inputCls = 'w-full px-3 py-2 font-body text-body-sm bg-light-surface-container-low border border-light-outline-variant rounded-md text-light-on-surface focus:ring-2 focus:ring-light-primary focus:outline-none';
+      const labelCls = 'block font-label text-label-sm text-light-on-surface-variant mb-1';
+      const footerHtml =
+        '<div class="pt-gutter-sm flex justify-end gap-gutter-sm">' +
+          '<button type="button" onclick="closeFormModal()" class="px-gutter-md py-2 font-label text-label-lg rounded-md border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low active:scale-95 transition-transform">Batal</button>' +
+          '<button type="submit" class="px-gutter-md py-2 font-label text-label-lg rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-95 transition-transform shadow-sm">Simpan Data</button>' +
+        '</div>';
+
+      if (activeTab === 'balita') {
+        form.innerHTML =
+          '<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">' +
+            '<div><label class="' + labelCls + '">Nama Lengkap Balita</label>' +
+            '<input id="f-namaBalita" list="child-names-list" required value="' + escapeHtml(existing.namaBalita || '') + '" oninput="triggerCrossAutofill(\'child\', this.value)" class="' + inputCls + '" /></div>' +
+            '<div><label class="' + labelCls + '">Tgl Lahir Balita</label>' +
+            '<input id="f-tglLahirBalita" type="date" required value="' + escapeHtml(existing.tglLahirBalita || '') + '" class="' + inputCls + '" /></div>' +
+            '<div><label class="' + labelCls + '">Gender</label>' +
+            '<select id="f-gender" class="' + inputCls + '">' +
+              '<option value="L"' + (existing.gender === 'L' ? ' selected' : '') + '>Laki-laki (L)</option>' +
+              '<option value="P"' + (existing.gender === 'P' ? ' selected' : '') + '>Perempuan (P)</option>' +
+            '</select></div>' +
+            nikFieldHtml('f-nikBalita', 'NIK Balita (16 digit)', existing.nikBalita || '') +
+            '<div><label class="' + labelCls + '">Nama Ibu</label>' +
+            '<input id="f-namaIbu" list="mother-names-list" required value="' + escapeHtml(existing.namaIbu || '') + '" oninput="triggerCrossAutofill(\'mother\', this.value)" class="' + inputCls + '" /></div>' +
+            nikFieldHtml('f-nikIbu', 'NIK Ibu (16 digit)', existing.nikIbu || '') +
+          '</div>' + footerHtml;
+      } else if (activeTab === 'ibuHamil') {
+        form.innerHTML =
+          '<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">' +
+            '<div><label class="' + labelCls + '">Nama Lengkap Ibu Hamil</label>' +
+            '<input id="f-namaIbuHamil" list="mother-names-list" required value="' + escapeHtml(existing.namaIbuHamil || '') + '" oninput="triggerCrossAutofill(\'mother\', this.value)" class="' + inputCls + '" /></div>' +
+            '<div><label class="' + labelCls + '">Tgl Lahir Ibu Hamil</label>' +
+            '<input id="f-tglLahirIbuHamil" type="date" required value="' + escapeHtml(existing.tglLahirIbuHamil || '') + '" class="' + inputCls + '" /></div>' +
+            '<div><label class="' + labelCls + '">Gender</label>' +
+            '<select id="f-gender" class="' + inputCls + '">' +
+              '<option value="P" selected>Perempuan (P)</option>' +
+            '</select></div>' +
+            nikFieldHtml('f-nikIbuHamil', 'NIK Ibu Hamil (16 digit)', existing.nikIbuHamil || '') +
+            '<div class="sm:col-span-2"><label class="' + labelCls + '">HPHT (Hari Pertama Haid Terakhir)</label>' +
+            '<input id="f-hpht" type="date" required value="' + escapeHtml(existing.hpht || '') + '" onchange="checkHphtInput()" class="' + inputCls + '" /></div>' +
+          '</div>' + footerHtml;
+        setTimeout(checkHphtInput, 0);
+      } else {
+        form.innerHTML =
+          '<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">' +
+            '<div><label class="' + labelCls + '">Nama Ibu Menyusui</label>' +
+            '<input id="f-namaIbuMenyusui" list="mother-names-list" required value="' + escapeHtml(existing.namaIbuMenyusui || '') + '" oninput="triggerCrossAutofill(\'mother\', this.value)" class="' + inputCls + '" /></div>' +
+            '<div><label class="' + labelCls + '">Tgl Lahir Ibu</label>' +
+            '<input id="f-tglLahirIbu" type="date" required value="' + escapeHtml(existing.tglLahirIbu || '') + '" class="' + inputCls + '" /></div>' +
+            '<div><label class="' + labelCls + '">Gender</label>' +
+            '<select id="f-gender" class="' + inputCls + '">' +
+              '<option value="P" selected>Perempuan (P)</option>' +
+            '</select></div>' +
+            nikFieldHtml('f-nikIbu', 'NIK Ibu (16 digit)', existing.nikIbu || '') +
+            '<div><label class="' + labelCls + '">Nama Anak</label>' +
+            '<input id="f-namaAnak" list="child-names-list" required value="' + escapeHtml(existing.namaAnak || '') + '" oninput="triggerCrossAutofill(\'child\', this.value)" class="' + inputCls + '" /></div>' +
+            nikFieldHtml('f-nikAnak', 'NIK Anak (16 digit)', existing.nikAnak || '') +
+            '<div class="sm:col-span-2"><label class="' + labelCls + '">Tgl Lahir Anak</label>' +
+            '<input id="f-tglLahirAnak" type="date" required value="' + escapeHtml(existing.tglLahirAnak || '') + '" class="' + inputCls + '" /></div>' +
+          '</div>' + footerHtml;
+      }
+      document.getElementById('form-modal').classList.remove('hidden');
+    }
+
+    function closeFormModal() {
+      document.getElementById('form-modal').classList.add('hidden');
+    }
+
+    function findDuplicateRecord(record) {
+      const list = dataset[activeTab] || [];
+      for (let i = 0; i < list.length; i++) {
+        const row = list[i];
+        if (record.id && row.id === record.id) continue;
+        if (activeTab === 'balita') {
+          if (record.nikBalita && row.nikBalita === record.nikBalita) return 'NIK Balita (' + row.nikBalita + ') sudah terdaftar (ID: ' + row.id + ').';
+          if (normName(record.namaBalita) && normName(row.namaBalita) === normName(record.namaBalita)) return 'Nama Balita "' + row.namaBalita + '" sudah terdaftar (ID: ' + row.id + ').';
+        } else if (activeTab === 'ibuHamil') {
+          if (record.nikIbuHamil && row.nikIbuHamil === record.nikIbuHamil) return 'NIK Ibu Hamil (' + row.nikIbuHamil + ') sudah terdaftar (ID: ' + row.id + ').';
+          if (normName(record.namaIbuHamil) && normName(row.namaIbuHamil) === normName(record.namaIbuHamil)) return 'Nama Ibu Hamil "' + row.namaIbuHamil + '" sudah terdaftar (ID: ' + row.id + ').';
+        } else {
+          if (record.nikAnak && row.nikAnak === record.nikAnak) return 'NIK Anak (' + row.nikAnak + ') sudah terdaftar (ID: ' + row.id + ').';
+          if (record.nikIbu && row.nikIbu === record.nikIbu) return 'NIK Ibu (' + row.nikIbu + ') sudah terdaftar (ID: ' + row.id + ').';
+        }
+      }
+      return null;
+    }
+
+    function cancelDuplicateSave() {
+      pendingDuplicateRecord = null;
+      document.getElementById('duplicate-modal').classList.add('hidden');
+      showToast('Batal menyimpan. Data duplikat dihindari.', 'info');
+    }
+
+    async function confirmDuplicateSave() {
+      if (!pendingDuplicateRecord) return;
+      const rec = pendingDuplicateRecord;
+      pendingDuplicateRecord = null;
+      document.getElementById('duplicate-modal').classList.add('hidden');
+      await performSaveRecord(rec, true);
+    }
+
+    async function performSaveRecord(record, allowDuplicate) {
+      const action = editingId ? 'update' : 'create';
+      try {
+        if (!gasUrl.trim()) {
+          const list = dataset[activeTab];
+          const idx = list.findIndex(x => x.id === record.id);
+          if (idx >= 0) list[idx] = record;
+          else list.unshift(record);
+          safeStorageSet(LS_DATA, JSON.stringify(dataset));
+        } else {
+          const res = await fetch(gasUrl.trim(), {
+            method: 'POST',
+            redirect: 'follow',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({ action, category: activeTab, record, allowDuplicate: Boolean(allowDuplicate) })
+          });
+          const json = await res.json();
+          if (json && json.duplicate) {
+            pendingDuplicateRecord = record;
+            document.getElementById('duplicate-modal-text').textContent = json.error || 'Data dengan NIK tersebut sudah terdaftar di Google Sheets.';
+            document.getElementById('duplicate-modal').classList.remove('hidden');
+            return;
+          }
+          if (json.error) throw new Error(json.error);
+          await loadAllData();
+        }
+        closeFormModal();
+        renderPublic();
+        renderTable();
+        refreshDatalists();
+        showToast('Data berhasil disimpan.', 'success');
+      } catch (err) {
+        showToast('Gagal menyimpan: ' + err.message, 'error');
+      }
+    }
+
+    async function handleFormSubmit(e) {
+      e.preventDefault();
+      let record = { id: editingId || genId() };
+      const niksToCheck = [];
+      if (activeTab === 'balita') {
+        record.namaBalita = document.getElementById('f-namaBalita').value.trim();
+        record.tglLahirBalita = document.getElementById('f-tglLahirBalita').value;
+        record.gender = document.getElementById('f-gender').value;
+        record.nikBalita = document.getElementById('f-nikBalita').value;
+        record.namaIbu = document.getElementById('f-namaIbu').value.trim();
+        record.nikIbu = document.getElementById('f-nikIbu').value;
+        niksToCheck.push(record.nikBalita, record.nikIbu);
+      } else if (activeTab === 'ibuHamil') {
+        record.namaIbuHamil = document.getElementById('f-namaIbuHamil').value.trim();
+        record.tglLahirIbuHamil = document.getElementById('f-tglLahirIbuHamil').value;
+        record.gender = document.getElementById('f-gender').value;
+        record.nikIbuHamil = document.getElementById('f-nikIbuHamil').value;
+        record.hpht = document.getElementById('f-hpht').value;
+        niksToCheck.push(record.nikIbuHamil);
+      } else {
+        record.namaIbuMenyusui = document.getElementById('f-namaIbuMenyusui').value.trim();
+        record.tglLahirIbu = document.getElementById('f-tglLahirIbu').value;
+        record.gender = document.getElementById('f-gender').value;
+        record.nikIbu = document.getElementById('f-nikIbu').value;
+        record.namaAnak = document.getElementById('f-namaAnak').value.trim();
+        record.nikAnak = document.getElementById('f-nikAnak').value;
+        record.tglLahirAnak = document.getElementById('f-tglLahirAnak').value;
+        niksToCheck.push(record.nikIbu, record.nikAnak);
+      }
+      if (niksToCheck.some(n => !/^\d{16}$/.test(n))) {
+        showToast('Semua kolom NIK wajib berisi tepat 16 digit angka.', 'error');
+        return;
+      }
+      const dupReason = findDuplicateRecord(record);
+      if (dupReason) {
+        pendingDuplicateRecord = record;
+        document.getElementById('duplicate-modal-text').textContent = dupReason;
+        document.getElementById('duplicate-modal').classList.remove('hidden');
+        return;
+      }
+      await performSaveRecord(record, false);
+    }
+
+    async function deleteRecord(id) {
+      try {
+        if (!gasUrl.trim()) {
+          dataset[activeTab] = dataset[activeTab].filter(x => x.id !== id);
+          safeStorageSet(LS_DATA, JSON.stringify(dataset));
+        } else {
+          const res = await fetch(gasUrl.trim(), {
+            method: 'POST',
+            redirect: 'follow',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({ action: 'delete', category: activeTab, record: { id } })
+          });
+          const json = await res.json();
+          if (json.error) throw new Error(json.error);
+          await loadAllData();
+        }
+        renderPublic();
+        renderTable();
+        refreshDatalists();
+        showToast('Data berhasil dihapus.', 'success');
+      } catch (err) {
+        showToast('Gagal menghapus: ' + err.message, 'error');
+      }
+    }
+
+    function exportActivePdf() {
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });
+      const rows = getFilteredRecords();
+      const labelMap = { balita: 'BALITA', ibuHamil: 'IBU HAMIL', ibuMenyusui: 'IBU MENYUSUI' };
+      doc.setFontSize(14);
+      doc.text('LAPORAN PENERIMA MAKAN BERGIZI GRATIS (MBG)', 14, 15);
+      doc.setFontSize(10);
+      doc.text('Kategori: ' + labelMap[activeTab] + ' | Total: ' + rows.length + ' data', 14, 22);
+      let head = [];
+      let body = [];
+      if (activeTab === 'balita') {
+        head = [['No.', 'Nama Balita', 'Tgl Lahir', 'L/P', 'NIK Balita', 'Nama Ibu', 'NIK Ibu']];
+        body = rows.map((r, idx) => [idx + 1, r.namaBalita, r.tglLahirBalita, r.gender, r.nikBalita, r.namaIbu, r.nikIbu]);
+      } else if (activeTab === 'ibuHamil') {
+        head = [['No.', 'Nama Ibu Hamil', 'Tgl Lahir', 'Gender', 'NIK Ibu Hamil', 'HPHT']];
+        body = rows.map((r, idx) => [idx + 1, r.namaIbuHamil, r.tglLahirIbuHamil, r.gender, r.nikIbuHamil, r.hpht]);
+      } else {
+        head = [['No.', 'Nama Ibu Menyusui', 'Tgl Lahir Ibu', 'Gender', 'NIK Ibu', 'Nama Anak', 'NIK Anak', 'Tgl Lahir Anak']];
+        body = rows.map((r, idx) => [idx + 1, r.namaIbuMenyusui, r.tglLahirIbu, r.gender, r.nikIbu, r.namaAnak, r.nikAnak, r.tglLahirAnak]);
+      }
+      doc.autoTable({ startY: 27, head, body, styles: { fontSize: 8.5 }, headStyles: { fillColor: [149, 0, 42] } });
+      doc.save('laporan-mbg-' + activeTab + '.pdf');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderPublic();
+      renderTable();
+      refreshDatalists();
+      if (safeStorageGet(LS_AUTH) === '1') {
+        applyAdminUiState(true);
+      }
+      loadAllData(false);
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const loginModal = document.getElementById('login-modal');
+        if (loginModal && !loginModal.classList.contains('hidden')) {
+          closeLoginModal();
+          return;
+        }
+        const sb = document.getElementById('slide-bar');
+        if (sb && !sb.classList.contains('-translate-x-full')) {
+          closeSlideBar();
+        }
+      }
+    });
+  </script>
+
+
+</body></html>
